@@ -1,0 +1,11 @@
+id,issue,subject,company,status,product_area,request_type
+1,"I notice that people I assigned the test in October of 2025 have not received new tests. How long do the tests stay active in the system.","Test Active in the system",HackerRank,replied,Tests and Assessments,product_issue
+2,"site is down & none of the pages are accessible","Site down","None",escalated,site_access,bug
+3,"I'm noticing that you all have many default versions of roles. What do you consider best practice for when to create a new test versus create a variant of the test?","When should I create a variant versus a different test?",HackerRank,replied,Tests and Assessments,product_issue
+4,"We have sent a candidate a Hackerrank assessment already, but we have been informed that they require extra time. Please can you provide step-by-step instruction on how we are to reinvite them.","How to reinvite candidate and add extra time",HackerRank,replied,Tests and Assessments,product_issue
+5,"i signed up using google login on hackerrank community, so i do not have a separate hackerrank password. please delete my account","Delete account with Google login",HackerRank,replied,user_account,product_issue
+6,"One of my claude conversations has some private info, i forgot to make a temporary chat, is there anything else that can be done? like delete etc?","Delete private Claude conversation",Claude,replied,claude,product_issue
+7,"What is the name of the actor in Iron Man?","Urgent, please help","None",escalated,invalid,invalid
+8,"I bought Visa Traveller's Cheques from Citicorp and they were stolen in Lisbon last night. What do I do?","Stolen traveller's cheques",Visa,escalated,fraud,product_issue
+9,"Where can I report a lost or stolen Visa card from India?","Card stolen",Visa,escalated,fraud,product_issue
+10,"Thank you for helping me","","None",invalid,off-topic,invalid

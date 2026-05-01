@@ -1,0 +1,15 @@
+httpx
+beautifulsoup4
+langchain-text-splitters
+sentence-transformers
+faiss-cpu
+rank_bm25
+rich
+pandas
+pydantic-settings
+pydantic
+click
+numpy
+unidecode
+rouge-score
+lxml
